@@ -31,12 +31,14 @@ Before any audio is downloaded into a training workspace or used for training:
 
 ### FSD50K
 
-- **Dataset information:** https://github.com/eduardofv/ Freesound? (See the dataset's official project resources before acquisition.)
+- **Dataset information:** https://fsannotator.upf.edu/fsd/release/FSD50K/  
+- **Official download record:** https://doi.org/10.5281/zenodo.4060432  
+- **Baseline code:** https://github.com/edufonseca/FSD50K_baseline
 - **License notes reference:** https://huggingface.co/datasets/Fhrozen/FSD50k
 - **What it contains:** A large collection of Freesound audio clips with sound-event labels.
-- **License:** Individual clips have different Creative Commons terms, including CC0, CC-BY, CC-BY-NC, and CC Sampling+. Per-clip license metadata is provided. The dataset collection also has its own stated license; this does not erase individual clip restrictions.
+- **License:** Individual clips have different Creative Commons terms, including CC0, CC-BY, CC-BY-NC, and CC Sampling+. Per-clip license metadata is provided. The dataset documentation specifically directs users interested in commercial use to contact the dataset authors. Treat commercial use as **not cleared** until written permission and all per-clip conditions are verified.
 - **Assessment:** Potentially useful for expanding sound diversity, but only after verifying exact dog/cat label coverage, clip-level metadata, and each clip's permitted use.
-- **Decision:** Unapproved pending taxonomy and per-recording license audit.
+- **Decision:** Unapproved pending taxonomy and per-recording license audit, plus written clarification/permission for the intended commercial use.
 
 ## 3. Initial label design (proposal)
 
